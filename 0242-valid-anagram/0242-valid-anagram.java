@@ -1,28 +1,33 @@
 class Solution {
     public boolean isAnagram(String s, String t) {
 
-        int[] freq1=new int[128];
-        int[] freq2=new int[128];
+        HashMap<Character,Integer> map=new HashMap<>();
+
+        if (s.length() != t.length()) return false;
+
 
         for(int i=0;i<s.length();i++)
         {
-            char c1=s.charAt(i);
-            freq1[c1]++;
+            
+            map.put(s.charAt(i),map.getOrDefault(s.charAt(i),0)+1);
         }
-         for(int j=0;j<t.length();j++)
-         {
-            char c2=t.charAt(j);
-
-            freq2[c2]++;
-         }
-         for(int i=0;i<128;i++)
-         {
-            if(freq1[i]!=freq2[i])
+        for(int i=0;i<t.length();i++)
+        {
+            char c2=t.charAt(i);
+           if( map.containsKey(c2))
+            {
+                map.put(c2,map.getOrDefault(c2,0)-1);
+                if(map.get(c2)==0)
+                {
+                    map.remove(c2);
+                }
+              
+            }
+            else
             {
                 return false;
             }
-         }
-
+        }
         return true;
     }
 }
