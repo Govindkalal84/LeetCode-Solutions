@@ -9,22 +9,22 @@ class Solution {
         {
             while(!st.isEmpty()&&arr2[i]>st.peek())
             {
-                   int a=st.pop();
-                   map.put(a,arr2[i]);
+                int a=st.pop();
+                 map.put(a,arr2[i]);
             }
-
             st.push(arr2[i]);
         }
-          while(!st.isEmpty())
-          {
+
+        while(!st.isEmpty())
+        {
             map.put(st.pop(),-1);
-          }
+        }
         int[] arr3=new int[arr1.length];
 
         for(int i=0;i<arr1.length;i++)
         {
             arr3[i]=map.get(arr1[i]);
         }
-        return  arr3;
+        return arr3;
     }
 }
