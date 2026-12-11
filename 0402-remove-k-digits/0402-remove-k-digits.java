@@ -1,8 +1,8 @@
 class Solution {
     public String removeKdigits(String num, int k) {
 
-        Stack<Character> st=new Stack<>();
 
+        Stack<Character> st=new Stack<>();
 
         for(int i=0;i<num.length();i++)
         {
@@ -21,23 +21,24 @@ class Solution {
             st.pop();
             k--;
         }
-          StringBuilder stb=new StringBuilder();
 
-          while(!st.isEmpty())
-          {
+        StringBuilder stb=new StringBuilder();
+
+        while(!st.isEmpty())
+        {
             stb.append(st.pop());
-          }
-          stb.reverse();
+        }
+            stb.reverse();
 
-          int i=0;
+            int i=0;
 
-          while(i<stb.length()&&stb.charAt(i)=='0')
-          {
-            i++;
-          }
-          String ans=stb.substring(i);
+            while(i<stb.length()&&stb.charAt(i)=='0')
+            {
+                i++;
+            }
+           String ans=stb.substring(i);
 
-          return ans.isEmpty()?"0":ans;
-        
+           return ans.isEmpty()?"0":ans;
+
     }
 }
