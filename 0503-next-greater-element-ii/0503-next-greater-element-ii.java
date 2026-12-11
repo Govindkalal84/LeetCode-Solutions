@@ -1,29 +1,28 @@
 class Solution {
-    public int[] nextGreaterElements(int[] arr) {
+    public int[] nextGreaterElements(int[] arr1) {
+          
+          int n=arr1.length;
 
-        int n=arr.length;
+          int[] arr2=new int[n];
+          Arrays.fill(arr2,-1);
+          Stack<Integer> st=new Stack<>();
 
-        int[] arr1=new int[n];
-
-        Arrays.fill(arr1,-1);
-
-        Stack<Integer> st=new Stack<>();
-
-        for(int i=0;i<2*n;i++)
-        {
+          for(int i=0;i<2*n;i++)
+          {
             int idx=i%n;
 
-            while(!st.isEmpty()&&arr[idx]>arr[st.peek()])
-
+            while(!st.isEmpty()&&arr1[idx]>arr1[st.peek()])
             {
                 int a=st.pop();
-                arr1[a]=arr[idx];
+                arr2[a]=arr1[idx];
             }
             if(i<n)
             {
                 st.push(idx);
             }
-        }
-        return arr1;
+
+          }
+
+         return arr2;
     }
 }
