@@ -167,6 +167,7 @@ Java Backend & Full Stack Developer | Bengaluru, India
 | [0242-valid-anagram](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0394-decode-string](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0443-string-compression](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0451-sort-characters-by-frequency) |
@@ -263,6 +264,7 @@ Java Backend & Full Stack Developer | Bengaluru, India
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
+| [0402-remove-k-digits](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
 | [0881-boats-to-save-people](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 ## Quicksort
 |  |
@@ -341,6 +343,7 @@ Java Backend & Full Stack Developer | Bengaluru, India
 | [0150-evaluate-reverse-polish-notation](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0155-min-stack) |
 | [0394-decode-string](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
@@ -361,6 +364,7 @@ Java Backend & Full Stack Developer | Bengaluru, India
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
