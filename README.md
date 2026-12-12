@@ -121,6 +121,7 @@ Java Backend & Full Stack Developer | Bengaluru, India
 | [0347-top-k-frequent-elements](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0456-132-pattern](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0523-continuous-subarray-sum](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0523-continuous-subarray-sum) |
@@ -211,6 +212,7 @@ Java Backend & Full Stack Developer | Bengaluru, India
 | [0349-intersection-of-two-arrays](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
+| [0456-132-pattern](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0456-132-pattern) |
 | [0704-binary-search](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
@@ -347,6 +349,7 @@ Java Backend & Full Stack Developer | Bengaluru, India
 | [0316-remove-duplicate-letters](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0316-remove-duplicate-letters) |
 | [0394-decode-string](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
+| [0456-132-pattern](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
@@ -369,6 +372,7 @@ Java Backend & Full Stack Developer | Bengaluru, India
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
+| [0456-132-pattern](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
@@ -377,4 +381,8 @@ Java Backend & Full Stack Developer | Bengaluru, India
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0901-online-stock-span) |
+## Ordered Set
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
