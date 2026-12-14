@@ -1,42 +1,38 @@
 class Solution {
     public String removeDuplicateLetters(String s) {
-
         Stack<Character> st=new Stack<>();
 
         int[] freq=new int[128];
-          boolean[] visited=new boolean[128];
+        boolean[] visited=new boolean[128];
 
         for(int i=0;i<s.length();i++)
         {
-            char c1=s.charAt(i);
-              freq[c1]++;
+            char c=s.charAt(i);
+            freq[c]++;
         }
 
         for(int i=0;i<s.length();i++)
         {
-            char c2=s.charAt(i);
-             freq[c2]--;
-
-             if(visited[c2])
-             {
+            char c=s.charAt(i);
+            freq[c]--;
+            if(visited[c])
+            {
                 continue;
-             }
-             while(!st.isEmpty()&&st.peek()>c2&&freq[st.peek()]>0)
-             {
+            }
+            while(!st.isEmpty()&&st.peek()>c&&freq[st.peek()]>0)
+            {
                 char remove=st.pop();
                 visited[remove]=false;
 
-             }
-             st.push(c2);
-             visited[c2]=true;
+            }
+            st.push(c);
+            visited[c]=true;
         }
         StringBuilder stb=new StringBuilder();
-        
-            while(!st.isEmpty())
-            {
-                stb.append(st.pop());
-            }
-        
-          return stb.reverse().toString();
+        while(!st.isEmpty())
+        {
+            stb.append(st.pop());
+        }
+        return stb.reverse().toString();
     }
 }
