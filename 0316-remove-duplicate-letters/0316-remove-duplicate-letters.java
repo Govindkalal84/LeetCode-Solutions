@@ -10,23 +10,21 @@ class Solution {
             char c=s.charAt(i);
             freq[c]++;
         }
-
         for(int i=0;i<s.length();i++)
         {
             char c=s.charAt(i);
-            freq[c]--;
-            if(visited[c])
-            {
+             freq[c]--;
+             if(visited[c])
+             {
                 continue;
-            }
-            while(!st.isEmpty()&&st.peek()>c&&freq[st.peek()]>0)
-            {
+             }
+             while(!st.isEmpty()&&st.peek()>c&&freq[st.peek()]>0)
+             {
                 char remove=st.pop();
                 visited[remove]=false;
-
-            }
-            st.push(c);
-            visited[c]=true;
+             }
+             st.push(c);
+             visited[c]=true;
         }
         StringBuilder stb=new StringBuilder();
         while(!st.isEmpty())
