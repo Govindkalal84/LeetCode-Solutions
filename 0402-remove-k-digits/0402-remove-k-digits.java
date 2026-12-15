@@ -3,35 +3,38 @@ class Solution {
 
         Stack<Character> st=new Stack<>();
 
+
+    
         for(int i=0;i<num.length();i++)
         {
-            char c1=num.charAt(i);
+            char c=num.charAt(i);
 
-            while(!st.isEmpty()&&k>0&&st.peek()>c1)
+            while(!st.isEmpty()&&st.peek()>c&&k>0)
             {
-               st.pop();
-               k--;
+                st.pop();
+                k--;
+
             }
-            st.push(c1);
+            st.push(c);
         }
         while(k>0)
         {
             st.pop();
             k--;
         }
-        StringBuilder stb =new StringBuilder();
-          while(!st.isEmpty())
-          {
+        StringBuilder stb=new StringBuilder();
+        while(!st.isEmpty())
+        {
             stb.append(st.pop());
-          }
-          int i=0;
-          stb.reverse();
+        }
+            stb.reverse();
+        int i=0;
           while(i<stb.length()&&stb.charAt(i)=='0')
           {
               i++;
           }
-        String ans=stb.substring(i);
-
+           String ans=stb.substring(i);
+        
         return ans.isEmpty()?"0":ans;
     }
 }
