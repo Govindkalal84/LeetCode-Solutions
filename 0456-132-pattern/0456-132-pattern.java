@@ -1,10 +1,8 @@
 class Solution {
     public boolean find132pattern(int[] arr) {
-
         Stack<Integer> st=new Stack<>();
-
+        
         int second=Integer.MIN_VALUE;
-
         for(int i=arr.length-1;i>=0;i--)
         {
             if(arr[i]<second)
@@ -14,7 +12,6 @@ class Solution {
             while(!st.isEmpty()&&arr[i]>st.peek())
             {
                 second=st.pop();
-
             }
             st.push(arr[i]);
         }
