@@ -1,23 +1,27 @@
 class Solution {
     public int numSubarraysWithSum(int[] arr, int goal) {
+        return ntg(arr,goal)-ntg(arr,goal-1);
 
-        HashMap<Integer,Integer> map=new HashMap<>();
-        map.put(0,1);
-
-         int sum=0;
-         int count=0;
-        for(int i=0;i<arr.length;i++)
-        {
-                sum+=arr[i];
-
-                int rem=sum-goal;
-
-                if(map.containsKey(rem))
-                {
-                   count+=map.get(rem);
-                }
-                map.put(sum,map.getOrDefault(sum,0)+1);
+    }
+static int ntg(int[] arr,int goal)
+{
+      if (goal < 0) {
+            return 0;
         }
-        return count;
+        int i=0;
+        int sum=0;
+        int count=0;
+        for(int j=0;j<arr.length;j++)
+        {
+            sum+=arr[j];
+
+            while(sum>goal)
+            {
+                sum-=arr[i];
+            i++;
+            }
+          count+=(j-i+1);
+        }
+   return  count;
     }
 }
