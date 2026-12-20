@@ -4,35 +4,34 @@ class Solution {
         int i=0;
         int mid=0;
         int j=arr.length-1;
-
         while(mid<=j)
         {
             if(arr[mid]==0)
             {
                 swap(arr,i,mid);
-                mid++;
                 i++;
+                mid++;
             }
             else if(arr[mid]==1)
             {
-                 mid++;
+                mid++;
             }
             else
             {
                 swap(arr,mid,j);
                 j--;
             }
+
         }
-        
-    }
 
-    static void swap(int[] arr,int i,int j)
-    {
-
-        int temp=arr[i];
+    
+}
+  static void swap(int[] arr,int i,int j)
+  {
+       int temp=arr[i];
         arr[i]=arr[j];
         arr[j]=temp;
         i++;
         j--;
-    }
+  }
 }
