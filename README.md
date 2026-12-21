@@ -189,6 +189,7 @@ Java Backend & Full Stack Developer | Bengaluru, India
 | [0443-string-compression](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
+| [0844-backspace-string-compare](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
 | [1208-get-equal-substrings-within-budget](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/1208-get-equal-substrings-within-budget) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -266,6 +267,7 @@ Java Backend & Full Stack Developer | Bengaluru, India
 | [0350-intersection-of-two-arrays-ii](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0443-string-compression](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
+| [0844-backspace-string-compare](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
 | [0881-boats-to-save-people](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -377,6 +379,7 @@ Java Backend & Full Stack Developer | Bengaluru, India
 | [0496-next-greater-element-i](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
+| [0844-backspace-string-compare](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
 | [0901-online-stock-span](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0901-online-stock-span) |
 ## Bracket Sequences
 |  |
@@ -409,4 +412,8 @@ Java Backend & Full Stack Developer | Bengaluru, India
 |  |
 | ------- |
 | [0456-132-pattern](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0456-132-pattern) |
+## Simulation
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
