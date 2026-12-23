@@ -1,23 +1,22 @@
 class Solution {
     public int firstUniqChar(String s) {
 
-        HashMap<Character,Integer> map=new HashMap<>();
-
-        for(int i=0;i<s.length();i++)
-        {
-            char c1=s.charAt(i);
-
-            map.put(c1,map.getOrDefault(c1,0)+1);
-        }
-        for(int i=0;i<s.length();i++)
-        {
-
-             char c1=s.charAt(i);
-            if(map.get(c1)==1)
+            HashMap<Character,Integer> map=new HashMap<>();
+            
+            for(int i=0;i<s.length();i++)
             {
-                return i;
+                char c=s.charAt(i);
+                map.put(c,map.getOrDefault(c,0)+1);
             }
-        }
-        return -1;
+            PriorityQueue<Integer> pq=new PriorityQueue<>((a,b)->map.get(a)-map.get(b));
+
+            for(int i=0;i<s.length();i++)
+            {
+                if(map.get(s.charAt(i))==1)
+                {
+                    return i;
+                }
+            }
+            return -1;
     }
 }
