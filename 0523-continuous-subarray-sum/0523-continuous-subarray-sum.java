@@ -3,30 +3,31 @@ class Solution {
 
         HashMap<Integer,Integer> map=new HashMap<>();
 
+        int sum=0;
         map.put(0,-1);
 
-           int sum=0;
         for(int i=0;i<arr.length;i++)
         {
-          sum+=arr[i];
+            sum+=arr[i];
 
+            int res=sum%k;
 
-          int rem=sum%k;
-
-          if(map.containsKey(rem))
-          {
-            if(i-map.get(rem)>=2)
+            if(map.containsKey(res))
             {
+                if(i-map.get(res)>=2)
+                {
 
-              return true;
+                return true;
+                }
             }
-          }
-          else
-          {
+            else
+            {
+                 map.put(res,i);
+            }
 
-          map.put(rem,i);
-          }
         }
-        return false;
+            return false;
+
+
     }
 }
