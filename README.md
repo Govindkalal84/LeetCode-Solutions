@@ -145,6 +145,7 @@ Java Backend & Full Stack Developer | Bengaluru, India
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1052-grumpy-bookstore-owner](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/1052-grumpy-bookstore-owner) |
 | [1089-duplicate-zeros](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/1089-duplicate-zeros) |
+| [1094-car-pooling](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/1094-car-pooling) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -255,6 +256,7 @@ Java Backend & Full Stack Developer | Bengaluru, India
 | [0930-binary-subarrays-with-sum](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
+| [1094-car-pooling](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/1094-car-pooling) |
 | [1208-get-equal-substrings-within-budget](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/1208-get-equal-substrings-within-budget) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -293,6 +295,7 @@ Java Backend & Full Stack Developer | Bengaluru, India
 | [0881-boats-to-save-people](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1094-car-pooling](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/1094-car-pooling) |
 ## Greedy
 |  |
 | ------- |
@@ -340,6 +343,7 @@ Java Backend & Full Stack Developer | Bengaluru, India
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0451-sort-characters-by-frequency) |
+| [1094-car-pooling](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/1094-car-pooling) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -423,4 +427,5 @@ Java Backend & Full Stack Developer | Bengaluru, India
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
+| [1094-car-pooling](https://github.com/Govindkalal84/LeetCode-Solutions/tree/master/1094-car-pooling) |
 <!---LeetCode Topics End-->
