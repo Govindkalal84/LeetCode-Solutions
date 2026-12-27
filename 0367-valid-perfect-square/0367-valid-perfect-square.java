@@ -1,28 +1,28 @@
 class Solution {
     public boolean isPerfectSquare(int n) {
 
-        int i=1;
-        int j=n;
+          int i=1;
+          int j=n;
 
-        while(i<=j)
-        {
+          while(i<=j)
+          {
             int mid=i+(j-i)/2;
 
-            long square=(long)mid*mid;
+            long sq=(long)mid*mid;
 
-            if(square==n)
+            if(sq==n)
             {
                 return true;
             }
-            else if(square<n)
-            {
-                i=mid+1;
-            }
-            else
+            else if(sq>n)
             {
                 j=mid-1;
             }
-        }
-        return false;
+            else
+            {
+                i=mid+1;
+            }
+          }
+          return false;
     }
 }
