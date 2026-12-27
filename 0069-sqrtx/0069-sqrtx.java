@@ -1,30 +1,31 @@
 class Solution {
     public int mySqrt(int x) {
 
-        int i=1;
-        int j=x/2;
-        int ans=0;
+         int i=1;
+         int j=x/2;  
+         int ans=0;
 
-        if(x<2)
-        {
-            return x;
-        }
+           if(x<2)
+           {
+              return x;
+           }
 
-        while(i<=j)
-        {
+         while(i<=j)
+         {
             int mid=i+(j-i)/2;
 
+            
+
             if(mid<=x/mid)
-            { 
+            {
                 ans=mid;
                 i=mid+1;
-
             }
-            else
+            else 
             {
-                j=mid-1;
+              j=mid-1;
             }
-        }
-       return ans;   
+         }
+         return ans;
     }
 }
