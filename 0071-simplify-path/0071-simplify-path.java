@@ -7,37 +7,35 @@ class Solution {
 
         for(int i=0;i<arr.length;i++)
         {
-              
               String s=arr[i];
-
-              if(s.equals("")||s.equals("."))
+        if(s.equals("")||s.equals("."))
+        {
+             continue;
+        }
+        else if(s.equals(".."))
+        {
+              if(!st.isEmpty())
               {
-                continue;
+                st.pop();
               }
-              else if(s.equals(".."))
-              {
-                  if(!st.isEmpty())
-                  {
-                    st.pop();
-                  }
-                 
-              }
-              else
-              {
-                  st.push(s);
-              }
+        }
+        else
+        {
+            st.push(s);
+        }
         }
         StringBuilder stb=new StringBuilder();
 
-          for(String s: st)
-          {
-              stb.append("/");
-              stb.append(s);
-          }
-              if(stb.length()==0)
-              {
-                return "/";
-              }
-        return stb.toString();
+           for(String str:st)
+           {
+            stb.append("/");
+            stb.append(str);
+           }
+           if(stb.length()==0)
+           {
+              return "/";
+           }
+
+           return stb.toString();
     }
 }
